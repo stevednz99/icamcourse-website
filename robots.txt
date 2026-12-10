@@ -31,4 +31,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://icamcourse.com.au/sitemap.xml
+Sitemap: https://www.icamcourse.com.au/sitemap.xml

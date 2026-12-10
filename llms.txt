@@ -16,16 +16,16 @@
 - Booking: https://v2.rtopilot.com.au/enrol/SKILL/courses/cmppbdop608bvj60tsysuwari
 
 ## Pages
-- [Home](https://icamcourse.com.au/): overview, options and quick answers
-- [ICAM Lead Investigator course](https://icamcourse.com.au/icam-lead-investigator/): content, structure, entry requirements, price
-- [On-site group training](https://icamcourse.com.au/icam-lead-investigator-group/): training at your workplace, minimum 4
-- [ICAM training for mining](https://icamcourse.com.au/icam-training-mining/)
-- [ICAM training for corporate and industry](https://icamcourse.com.au/icam-training-corporate/)
-- [Locations](https://icamcourse.com.au/locations/)
-- [What is ICAM?](https://icamcourse.com.au/what-is-icam/): plain-English guide
-- [FAQs](https://icamcourse.com.au/faq/)
-- [About](https://icamcourse.com.au/about-us/)
-- [Contact](https://icamcourse.com.au/contact-us/)
+- [Home](https://www.icamcourse.com.au/): overview, options and quick answers
+- [ICAM Lead Investigator course](https://www.icamcourse.com.au/icam-lead-investigator/): content, structure, entry requirements, price
+- [On-site group training](https://www.icamcourse.com.au/icam-lead-investigator-group/): training at your workplace, minimum 4
+- [ICAM training for mining](https://www.icamcourse.com.au/icam-training-mining/)
+- [ICAM training for corporate and industry](https://www.icamcourse.com.au/icam-training-corporate/)
+- [Locations](https://www.icamcourse.com.au/locations/)
+- [What is ICAM?](https://www.icamcourse.com.au/what-is-icam/): plain-English guide
+- [FAQs](https://www.icamcourse.com.au/faq/)
+- [About](https://www.icamcourse.com.au/about-us/)
+- [Contact](https://www.icamcourse.com.au/contact-us/)
 
 ## FAQs
 - Is the ICAM course nationally recognised? Yes. The ICAM Lead Investigator course delivers two nationally recognised units: BSBWHS515 Lead initial response to and investigate WHS incidents, and RIIWHS301E Conduct safety and health investigations. On successful completion you receive a Statement of Attainment recognised under the Australian Qualifications Framework.
